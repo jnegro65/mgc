@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+    --color-mgc-navy: #0B1B36;
+    --color-mgc-navy-light: #152B52;
+    --color-mgc-gold: #C49123;
+    --color-mgc-gold-light: #DFB145;
+}
